@@ -74,6 +74,7 @@ Call `get_safety`, run the binary, consume the API.
 | [docs/integrating.md](docs/integrating.md) | How your contract calls `get_safety` and gates on both severity and the bitset |
 | [docs/contract-interface.md](docs/contract-interface.md) | `get_safety(asset)` design and the `evidence_hash` encoding |
 | [docs/checks.md](docs/checks.md) | Each mechanic Assay checks, and what it can and cannot conclude |
+| [docs/environment.md](docs/environment.md) | Every `ASSAY_*` environment variable: who reads it, its default and meaning, and the two meanings of `ASSAY_NETWORK` |
 | [docs/networks.md](docs/networks.md) | How each check behaves on testnet: choosing the network, undetermined rules, the evidence binding and the `ASSAY_NETWORK` caveat |
 | [docs/cli.md](docs/cli.md) | The `assay` binary: scan, attestation, verify, diff, history, serve |
 | [docs/api.md](docs/api.md) | Every HTTP endpoint, and the JSON each one returns |
